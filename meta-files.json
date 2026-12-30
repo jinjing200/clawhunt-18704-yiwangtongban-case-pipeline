@@ -1,8 +1,8 @@
 {
  "algorithm": "sha256",
- "count": 145,
- "total_bytes": 21824378,
- "generated_at": "2026-12-30T17:43:17+0800",
+ "count": 146,
+ "total_bytes": 21824694,
+ "generated_at": "2026-12-30T17:55:48+0800",
  "root": "clawhunt-18704-ywtb-case-theme-pipeline",
  "files": [
   {
@@ -11,14 +11,19 @@
    "sha256": "8e1480a4176f9705ace9bd723b70732c177fe1f443a378f0c1145d1cd13399c1"
   },
   {
+   "path": ".gitignore",
+   "bytes": 60,
+   "sha256": "2b30b933d5f8ae3aeb2e6bb5044732806cf78ebc0dd858102f247e97188b4630"
+  },
+  {
    "path": "PROGRESS.log",
-   "bytes": 1014,
-   "sha256": "f23ec1c0ebd738cc6ba401fab2e1a972cf7291db3dd58d56eaa4434a46efb11b"
+   "bytes": 1238,
+   "sha256": "69b193b7944346f1833443cfbd350e76a93c03b6b31d7a348bb5cd38aa91d40e"
   },
   {
    "path": "README.md",
-   "bytes": 8143,
-   "sha256": "32405247c761d23565294a98d1abe58805184c3a9539449be9db22dfe2496c87"
+   "bytes": 8159,
+   "sha256": "1270700891cb97a0ecfd66c45dbca5df31a7f9b1d7bfca2bb55d86a31e1c234f"
   },
   {
    "path": "SOURCES.md",
@@ -52,8 +57,8 @@
   },
   {
    "path": "docs/milestones.md",
-   "bytes": 6041,
-   "sha256": "4b4684c91e248854ae100899a3f00ab7c778c9cf9223cd2ca8fec1f808e71b75"
+   "bytes": 6057,
+   "sha256": "300791b83d52531ff9054afba417bc4f085235548071573fc9695035b854fd8a"
   },
   {
    "path": "docs/model_trial.md",

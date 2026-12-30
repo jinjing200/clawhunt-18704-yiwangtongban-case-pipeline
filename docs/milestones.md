@@ -24,7 +24,7 @@ graph TD
 
 | # | 里程碑 | 产出 | 检查点（命令 → 预期） | 人天 |
 |---|---|---|---|---|
-| M1 | 契约冻结 | `instruction.md`（35 KB，19 节）、`task.toml`；9 个产物名、7 张表列序、20 个 reason_code 闭集、13 个 counts 键、CLI 退出码 | `python3 -c "import tomllib"`（3.9 无，用 `grep -c '^\[' task.toml`）→ 7 个段；`grep -c 'reason_code' instruction.md` → 出现在 §4.1 闭集；`wc -c instruction.md` → 35,279 | 0.5 |
+| M1 | 契约冻结 | `instruction.md`（35 KB，17 节（§0–§16））、`task.toml`；9 个产物名、7 张表列序、20 个 reason_code 闭集、13 个 counts 键、CLI 退出码 | `python3 -c "import tomllib"`（3.9 无，用 `grep -c '^\[' task.toml`）→ 7 个段；`grep -c 'reason_code' instruction.md` → 出现在 §4.1 闭集；`wc -c instruction.md` → 35,279 | 0.5 |
 | M2 | 数据与预言机 | `tests/fixtures/reference.py`（771 行，**独立实现**，不 import solution）、`gen_fixtures.py`（726 行，seeded）、三套数据 + expected | 见下表「三套数据规模」；`python3 -c` 读 `expected/summary.json` → `conservation.ok is True` | 1.0 |
 | M3 | 起始工程 | `environment/app/pipeline/{legacy.py,cli.py}`（能跑、口径全错，缺陷 10 条与题面 §15 一一对应）、`data/dev` + `data/edge` 输入、`Dockerfile` | `docker`/本机 `python3 -m pipeline.cli run --input data/dev --out /tmp/x` → 退出 0，但只出 13 列；test_outputs 在 legacy 上 20/110、reward 0 | 0.5 |
 | M4 | 参考解 | `solution/files/pipeline/` 9 个模块（spec/sla/extract/normalize/corrections/reconcile/export/cli/__init__）、`solution/solve.sh` | `APP_DIR=… bash tests/test.sh` → `reward.txt=1`，`reward.json: checks_passed=110`；edge 0.04 s、dev 0.09 s、hidden 1.35 s | 1.0 |

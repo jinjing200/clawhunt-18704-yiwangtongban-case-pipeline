@@ -27,7 +27,7 @@
   PROGRESS.log              ← 阶段流水（带时间）
   meta.json meta-files.json ← 统计 + 全量 sha256 清单（tools/mkmeta.py 生成）
   harbor_task/
-    instruction.md          ← 做题者唯一说明（35 KB，19 节）
+    instruction.md          ← 做题者唯一说明（35 KB，17 节（§0–§16））
     task.toml               ← Harbor 配置
     environment/
       Dockerfile            ← python:3.11-slim，零装包、零外网
