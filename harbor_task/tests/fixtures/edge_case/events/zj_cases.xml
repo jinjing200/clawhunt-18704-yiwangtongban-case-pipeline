@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cases>
+  <case case_no="ED-0015">
+    <item_code>IT03</item_code>
+    <district_code>310101</district_code>
+    <applicant_name>张伟</applicant_name>
+    <applicant_id>310101198803121234</applicant_id>
+    <phone>13800001234</phone>
+    <email>zhang.wei@example.gov.cn</email>
+    <accept_date>2026-09-28</accept_date>
+    <finish_date>2026-10-08</finish_date>
+    <source_status>已办结</source_status>
+    <suspend_days>0</suspend_days>
+    <received_at>2026-09-28T09:30:00</received_at>
+  </case>
+  <case case_no="ED-0019">
+    <item_code>IT07</item_code>
+    <district_code>310115</district_code>
+    <applicant_name>张伟</applicant_name>
+    <applicant_id>310101198803121234</applicant_id>
+    <phone>13800001234</phone>
+    <email>zhang.wei@example.gov.cn</email>
+    <accept_date>2026-12-28</accept_date>
+    <finish_date></finish_date>
+    <source_status>已受理</source_status>
+    <suspend_days>0</suspend_days>
+    <received_at>2026-12-28T09:30:00</received_at>
+  </case>
+</cases>

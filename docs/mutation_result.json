@@ -1,0 +1,290 @@
+{
+ "equivalent": {
+  "still_passing": 1,
+  "total": 1
+ },
+ "mode": "mutants",
+ "ok": true,
+ "rows": [
+  {
+   "checks_failed": 3,
+   "checks_passed": 107,
+   "description": "预警边界 off-by-one：剩余天数 == 预警阈值时判 normal",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F11",
+    "F12",
+    "F14"
+   ],
+   "file": "sla.py",
+   "id": "MUT-01",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 6,
+   "checks_passed": 104,
+   "description": "到期日不减挂起工作日",
+   "expected": "fail",
+   "failed_check_ids": [
+    "D04",
+    "D05",
+    "F03",
+    "F11",
+    "F12",
+    "F14"
+   ],
+   "file": "sla.py",
+   "id": "MUT-02",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 6,
+   "checks_passed": 104,
+   "description": "日历忽略 calendar.csv 的节假日与调休上班",
+   "expected": "fail",
+   "failed_check_ids": [
+    "D02",
+    "D09",
+    "E01",
+    "F11",
+    "F12",
+    "F14"
+   ],
+   "file": "spec.py",
+   "id": "MUT-03",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 3,
+   "checks_passed": 107,
+   "description": "忽略溯及版本，永远只用受理日版本",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F11",
+    "F12",
+    "F14"
+   ],
+   "file": "spec.py",
+   "id": "MUT-04",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 84,
+   "checks_passed": 26,
+   "description": "未登记的委办局文件前缀不再被拒（会直接进主表）",
+   "expected": "fail",
+   "failed_check_ids": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08"
+   ],
+   "file": "normalize.py",
+   "id": "MUT-05",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 18,
+   "checks_passed": 92,
+   "description": "区划撤并不跟随，current_district 永远是受理时区划",
+   "expected": "fail",
+   "failed_check_ids": [
+    "B02",
+    "B15",
+    "C05",
+    "C07",
+    "C09",
+    "C13",
+    "D18",
+    "D19"
+   ],
+   "file": "spec.py",
+   "id": "MUT-06",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 5,
+   "checks_passed": 105,
+   "description": "脱敏长度多一位",
+   "expected": "fail",
+   "failed_check_ids": [
+    "D11",
+    "D12",
+    "E01",
+    "F11",
+    "F12"
+   ],
+   "file": "spec.py",
+   "id": "MUT-07",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 11,
+   "checks_passed": 99,
+   "description": "办结早于受理的脏数据不再被拒",
+   "expected": "fail",
+   "failed_check_ids": [
+    "B15",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F07",
+    "F11",
+    "F12"
+   ],
+   "file": "normalize.py",
+   "id": "MUT-08",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 6,
+   "checks_passed": 104,
+   "description": "同件号多源上报去重改成「先到的赢」",
+   "expected": "fail",
+   "failed_check_ids": [
+    "B03",
+    "B14",
+    "F03",
+    "F07",
+    "F11",
+    "F17"
+   ],
+   "file": "cli.py",
+   "id": "MUT-09",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 6,
+   "checks_passed": 104,
+   "description": "冲正后 last_correction_id 指回被冲正那条",
+   "expected": "fail",
+   "failed_check_ids": [
+    "D16",
+    "D26",
+    "D28",
+    "E01",
+    "F11",
+    "F12"
+   ],
+   "file": "corrections.py",
+   "id": "MUT-10",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 8,
+   "checks_passed": 102,
+   "description": "重复 correction_id 不再被拒",
+   "expected": "fail",
+   "failed_check_ids": [
+    "D22",
+    "D27",
+    "E01",
+    "F02",
+    "F05",
+    "F06",
+    "F07",
+    "F19"
+   ],
+   "file": "corrections.py",
+   "id": "MUT-11",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 7,
+   "checks_passed": 103,
+   "description": "duplicates.csv 不再记录被覆盖的落选行",
+   "expected": "fail",
+   "failed_check_ids": [
+    "B14",
+    "F01",
+    "F02",
+    "F07",
+    "F10",
+    "F11",
+    "F17"
+   ],
+   "file": "cli.py",
+   "id": "MUT-12",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 3,
+   "checks_passed": 107,
+   "description": "作废件被计入已办结",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F02",
+    "F11",
+    "F14"
+   ],
+   "file": "reconcile.py",
+   "id": "MUT-13",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 2,
+   "checks_passed": 108,
+   "description": "迟到影响清单的字段列表不再按字母序",
+   "expected": "fail",
+   "failed_check_ids": [
+    "E06",
+    "E07"
+   ],
+   "file": "cli.py",
+   "id": "MUT-14",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 2,
+   "checks_passed": 108,
+   "description": "camelCase 别名 mobile 丢失，jy 来源手机号脱敏为空",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F11",
+    "F12"
+   ],
+   "file": "extract.py",
+   "id": "MUT-15",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 18,
+   "checks_passed": 92,
+   "description": "未知状态词直接透传而不是进 rejects",
+   "expected": "fail",
+   "failed_check_ids": [
+    "B09",
+    "B15",
+    "D25",
+    "D27",
+    "D28",
+    "E01",
+    "F02",
+    "F03"
+   ],
+   "file": "normalize.py",
+   "id": "MUT-16",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 0,
+   "checks_passed": 110,
+   "description": "等价变异：排序键等价写法，产物必须逐字节不变",
+   "expected": "pass",
+   "failed_check_ids": [],
+   "file": "cli.py",
+   "id": "EQ-01",
+   "verdict": "pass"
+  }
+ ],
+ "single_point": {
+  "caught": 16,
+  "total": 16
+ },
+ "wall_seconds": 37.26
+}

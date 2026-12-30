@@ -1,0 +1,7 @@
+correction_id|target_case_no|revision_no|arrived_at|correction_type|patch
+EC13|ED-0003|3|2026-12-20T15:00:00|amend|"{""item_code"": ""IT04"", ""accept_date"": ""2025-01-15""}"
+EC14|ED-0005|1|2026-12-20T15:10:00|amend|"{""finish_date"": ""2026-12-18"", ""source_status"": ""已办结""}"
+EC15|ED-0020|1|2026-12-20T15:20:00|amend|"{""district_code"": ""310108""}"
+EC16|ED-0011|1|2026-12-20T15:30:00|amend|"{""suspend_days"": ""2""}"
+EC17|ED-0006|1|2026-12-20T15:40:00|amend|"{""applicant_name"": ""欧阳明月""}"
+EC18|ED-0006|2|2026-12-20T15:50:00|reverse|{}

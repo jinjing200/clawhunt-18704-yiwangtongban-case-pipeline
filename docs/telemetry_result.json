@@ -1,0 +1,205 @@
+{
+ "task": "18704",
+ "generated_at": "2026-12-30T11:25:00+08:00",
+ "timezone": "CST (UTC+8)",
+ "source_of_truth": "file mtimes + command outputs + PROGRESS.log; no estimates",
+ "stages": [
+  {
+   "id": "S0",
+   "name": "接手/骨架",
+   "start": "2026-12-30T09:04:26+08:00",
+   "end": "2026-12-30T09:04:30+08:00",
+   "wall_seconds": null,
+   "outputs": [
+    "PROGRESS.log"
+   ],
+   "note": "墙钟 < 1 分钟，mtime 精度只到秒"
+  },
+  {
+   "id": "S1",
+   "name": "独立预言机",
+   "start": "2026-12-30T09:07:30+08:00",
+   "end": "2026-12-30T09:08:00+08:00",
+   "wall_seconds": 60,
+   "outputs": [
+    "harbor_task/tests/fixtures/reference.py"
+   ]
+  },
+  {
+   "id": "S2",
+   "name": "三套数据生成",
+   "start": "2026-12-30T09:08:15+08:00",
+   "end": "2026-12-30T09:12:49+08:00",
+   "wall_seconds": 274,
+   "outputs": [
+    "harbor_task/tests/fixtures/gen_fixtures.py",
+    "dev_case/",
+    "edge_case/",
+    "hidden_case/"
+   ]
+  },
+  {
+   "id": "S3",
+   "name": "参考解 9 模块",
+   "start": "2026-12-30T09:08:42+08:00",
+   "end": "2026-12-30T09:13:03+08:00",
+   "wall_seconds": 261,
+   "outputs": [
+    "harbor_task/solution/files/pipeline/",
+    "harbor_task/solution/solve.sh"
+   ]
+  },
+  {
+   "id": "S4",
+   "name": "判分脚本 110 CHECK",
+   "start": "2026-12-30T09:12:24+08:00",
+   "end": "2026-12-30T09:16:31+08:00",
+   "wall_seconds": 247,
+   "outputs": [
+    "harbor_task/tests/test.sh",
+    "harbor_task/tests/test_outputs.py",
+    "checks/mutation.py"
+   ]
+  },
+  {
+   "id": "S5",
+   "name": "首次 oracle 真跑",
+   "start": "2026-12-30T09:15:00+08:00",
+   "end": "2026-12-30T09:16:31+08:00",
+   "wall_seconds": 2.2,
+   "outputs": [
+    "checks/out/oracle.json"
+   ],
+   "result": "110/110 reward=1.0"
+  },
+  {
+   "id": "S6",
+   "name": "题面与 task.toml",
+   "start": "2026-12-30T09:26:00+08:00",
+   "end": "2026-12-30T09:29:53+08:00",
+   "wall_seconds": 233,
+   "outputs": [
+    "harbor_task/instruction.md",
+    "harbor_task/task.toml"
+   ]
+  },
+  {
+   "id": "S7",
+   "name": "verify 自验框架",
+   "start": "2026-12-30T09:30:16+08:00",
+   "end": "2026-12-30T09:32:00+08:00",
+   "wall_seconds": 43.3,
+   "outputs": [
+    "checks/verify.py",
+    "checks/out/all.json"
+   ]
+  },
+  {
+   "id": "S8",
+   "name": "判分加固 child_env",
+   "start": "2026-12-30T09:31:45+08:00",
+   "end": "2026-12-30T09:33:00+08:00",
+   "wall_seconds": null,
+   "outputs": [
+    "harbor_task/tests/test_outputs.py"
+   ]
+  },
+  {
+   "id": "S9",
+   "name": "反作弊审计 13 探针",
+   "start": "2026-12-30T09:33:00+08:00",
+   "end": "2026-12-30T09:37:00+08:00",
+   "wall_seconds": 85.0,
+   "outputs": [
+    "checks/audit.py",
+    "docs/audit_result.json",
+    "checks/out/audit_result.json"
+   ]
+  },
+  {
+   "id": "S10",
+   "name": "文档六件",
+   "start": "2026-12-30T09:38:00+08:00",
+   "end": "2026-12-30T09:39:50+08:00",
+   "wall_seconds": 110,
+   "outputs": [
+    "docs/mutation_report.md",
+    "docs/anti_cheat_audit.md",
+    "docs/milestones.md",
+    "docs/telemetry.md",
+    "README.md",
+    "SOURCES.md"
+   ]
+  },
+  {
+   "id": "S11",
+   "name": "模型试做（盲测子代理）",
+   "start": "2026-12-30T09:33:00+08:00",
+   "end": null,
+   "wall_seconds": null,
+   "outputs": [
+    "docs/model_trial.md"
+   ],
+   "note": "09:33 起第一个试做子代理无回执，11:24 CST 重启为 model-trial-18704 并重建 checks/trial_app（environment/app 的拷贝）"
+  },
+  {
+   "id": "S12",
+   "name": "清单元数据",
+   "start": "2026-12-30T11:22:00+08:00",
+   "end": "2026-12-30T11:22:30+08:00",
+   "wall_seconds": 30,
+   "outputs": [
+    "meta.json",
+    "meta-files.json"
+   ],
+   "result": "143 files, 21816124 bytes, recheck 143/143 ok"
+  }
+ ],
+ "waits": [
+  {
+   "what": "模型试做子代理 model-trial-18704",
+   "start": "2026-12-30T11:24:00+08:00",
+   "end": null,
+   "status": "running"
+  }
+ ],
+ "verification": {
+  "oracle": {
+   "reward": 1.0,
+   "passed": 110,
+   "total": 110,
+   "seconds": 2.26
+  },
+  "empty": {
+   "reward": 0.0,
+   "passed": 20,
+   "total": 110,
+   "seconds": 1.16
+  },
+  "determinism": {
+   "dev_case": true,
+   "edge_case": true,
+   "hidden_case": true,
+   "seconds": 3.0
+  },
+  "mutants": {
+   "caught": "16/16",
+   "equivalent_pass": "1/1",
+   "seconds": 37.34
+  },
+  "all_ok": true,
+  "all_rerun_at": "2026-12-30T11:21:40+08:00"
+ },
+ "tokens": {
+  "measured": false,
+  "value": null,
+  "unit": "tokens",
+  "reason": "read_usage 在群聊里返回 Usage is available only in a conversation with the owner.（2026-12-30 09:38 CST 实测）",
+  "how_to_fill": "owner 单聊里调 read_usage days=1，把本 bot 当日 token 与费用抄进 tokens.value 并把 measured 改为 true"
+ },
+ "actions": {
+  "run_url": null,
+  "commit": null,
+  "result": "待首领 push 后回填"
+ }
+}

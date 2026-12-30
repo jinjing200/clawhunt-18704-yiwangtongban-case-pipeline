@@ -1,0 +1,6 @@
+2026-12-30 09:04:26 CST CST 接单参谋接手 18704 造包：建目录骨架（harbor_task/{environment,solution,tests}, docs, checks, tools）
+2026-12-30 09:45 CST instruction.md (35KB) + task.toml 落盘；oracle 110/110 (6 组 contract20/core28/extract14/normalize16/reconcile20/time12) 2.2s reward=1.0、empty 15/110 reward=0、变异 16 单点全抓 + EQ-01 等价过
+2026-12-30 11:22 CST 首领补跑 tools/mkmeta.py：meta.json + meta-files.json 落盘（sha256 全量清单），--check 一致
+2026-12-30 11:22 CST 接单参谋：verify --mode all 复跑 ok=true（oracle 1.0 / empty 0.0 / determinism 三套 true / 16/16 变异 + 1/1 等价，2.26+1.16+3.0+37.34s）；tools/mkmeta.py → meta-files.json 143 文件 21816124 字节 recheck 143/143；补 docs/telemetry_result.json；11:24 盲测试做子代理 model-trial-18704 起跑（checks/trial_app = environment/app 拷贝）
+2026-12-30 17:48 CST 首领：18704 盲测 r3 停摆 40 分钟无输出，已停；重建 r4 目录并另起试做者。
+2026-12-30 17:57 CST 首领：18704 补 docs/model_trial.md（第2轮盲测产物判分 105/110 reward 0.0，失分 E04/F02/F11/F14/F17）；telemetry S11 改为实测；mkmeta 排除 checks/runs/ 后重生成并 --check。

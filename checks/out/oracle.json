@@ -1,0 +1,48 @@
+{
+ "expect": "reward 1.0, 110/110",
+ "mode": "oracle",
+ "observed": {
+  "checks_failed": 0,
+  "checks_passed": 110,
+  "checks_total": 110,
+  "failed_first": [],
+  "groups": {
+   "contract": {
+    "failed": 0,
+    "passed": 20,
+    "total": 20
+   },
+   "core": {
+    "failed": 0,
+    "passed": 28,
+    "total": 28
+   },
+   "extract": {
+    "failed": 0,
+    "passed": 14,
+    "total": 14
+   },
+   "normalize": {
+    "failed": 0,
+    "passed": 16,
+    "total": 16
+   },
+   "reconcile": {
+    "failed": 0,
+    "passed": 20,
+    "total": 20
+   },
+   "time": {
+    "failed": 0,
+    "passed": 12,
+    "total": 12
+   }
+  },
+  "rc": 0,
+  "reward": 1.0,
+  "reward_txt": "1",
+  "seconds": 2.24
+ },
+ "ok": true,
+ "wall_seconds": 2.26
+}

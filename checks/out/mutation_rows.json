@@ -1,0 +1,345 @@
+[
+ {
+  "id": "MUT-01",
+  "file": "sla.py",
+  "line": 27,
+  "old": "status = \"warning\" if remaining <= item[\"warn_days\"] else \"normal\"",
+  "new": "status = \"warning\" if remaining < item[\"warn_days\"] else \"normal\"",
+  "desc": "预警边界 off-by-one：剩余天数 == 预警阈值时判 normal",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 107,
+  "failed": 3,
+  "first": "F11",
+  "all_failed": [
+   "F11",
+   "F12",
+   "F14"
+  ]
+ },
+ {
+  "id": "MUT-02",
+  "file": "sla.py",
+  "line": 10,
+  "old": "due = cal.add(row[\"accept_date\"], item[\"committed_days\"] + row[\"suspen",
+  "new": "due = cal.add(row[\"accept_date\"], item[\"committed_days\"], basis)",
+  "desc": "到期日不减挂起工作日",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 104,
+  "failed": 6,
+  "first": "D04",
+  "all_failed": [
+   "D04",
+   "D05",
+   "F03",
+   "F11",
+   "F12",
+   "F14"
+  ]
+ },
+ {
+  "id": "MUT-03",
+  "file": "spec.py",
+  "line": 54,
+  "old": "ov = self.overrides.get(d.isoformat())",
+  "new": "return d.weekday() < 5",
+  "desc": "日历忽略 calendar.csv 的节假日与调休上班",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 104,
+  "failed": 6,
+  "first": "D02",
+  "all_failed": [
+   "D02",
+   "D09",
+   "E01",
+   "F11",
+   "F12",
+   "F14"
+  ]
+ },
+ {
+  "id": "MUT-04",
+  "file": "spec.py",
+  "line": 193,
+  "old": "if retro:",
+  "new": "if False:",
+  "desc": "忽略溯及版本，永远只用受理日版本",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 107,
+  "failed": 3,
+  "first": "F11",
+  "all_failed": [
+   "F11",
+   "F12",
+   "F14"
+  ]
+ },
+ {
+  "id": "MUT-05",
+  "file": "normalize.py",
+  "line": 44,
+  "old": "if dept_code not in spec.depts:",
+  "new": "if False:",
+  "desc": "未登记的委办局文件前缀不再被拒（会直接进主表）",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 26,
+  "failed": 84,
+  "first": "A01",
+  "all_failed": [
+   "A01",
+   "A02",
+   "A03",
+   "A04",
+   "A05",
+   "A06",
+   "A07",
+   "A08"
+  ]
+ },
+ {
+  "id": "MUT-06",
+  "file": "spec.py",
+  "line": 207,
+  "old": "for _ in range(5):",
+  "new": "for _ in range(0):",
+  "desc": "区划撤并不跟随，current_district 永远是受理时区划",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 92,
+  "failed": 18,
+  "first": "B02",
+  "all_failed": [
+   "B02",
+   "B15",
+   "C05",
+   "C07",
+   "C09",
+   "C13",
+   "D18",
+   "D19"
+  ]
+ },
+ {
+  "id": "MUT-07",
+  "file": "spec.py",
+  "line": 96,
+  "old": "return v[:pre] + mask_char * (len(v) - pre - suf) + (v[-suf:] if suf e",
+  "new": "return v[:pre] + mask_char * (len(v) - pre - suf + 1) + (v[-suf:] if s",
+  "desc": "脱敏长度多一位",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 105,
+  "failed": 5,
+  "first": "D11",
+  "all_failed": [
+   "D11",
+   "D12",
+   "E01",
+   "F11",
+   "F12"
+  ]
+ },
+ {
+  "id": "MUT-08",
+  "file": "normalize.py",
+  "line": 48,
+  "old": "if finish and finish < accept:",
+  "new": "if False and finish and finish < accept:",
+  "desc": "办结早于受理的脏数据不再被拒",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 99,
+  "failed": 11,
+  "first": "B15",
+  "all_failed": [
+   "B15",
+   "F02",
+   "F03",
+   "F04",
+   "F05",
+   "F07",
+   "F11",
+   "F12"
+  ]
+ },
+ {
+  "id": "MUT-09",
+  "file": "cli.py",
+  "line": 205,
+  "old": "for row in sorted(candidates, key=lambda r: (r[\"received_at\"], r[\"sour",
+  "new": "for row in sorted(candidates, key=lambda r: (r[\"received_at\"], r[\"sour",
+  "desc": "同件号多源上报去重改成「先到的赢」",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 104,
+  "failed": 6,
+  "first": "B03",
+  "all_failed": [
+   "B03",
+   "B14",
+   "F03",
+   "F07",
+   "F11",
+   "F17"
+  ]
+ },
+ {
+  "id": "MUT-10",
+  "file": "corrections.py",
+  "line": 91,
+  "old": "prev_row[\"last_correction_id\"] = cid",
+  "new": "prev_row[\"last_correction_id\"] = prev_cid",
+  "desc": "冲正后 last_correction_id 指回被冲正那条",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 104,
+  "failed": 6,
+  "first": "D16",
+  "all_failed": [
+   "D16",
+   "D26",
+   "D28",
+   "E01",
+   "F11",
+   "F12"
+  ]
+ },
+ {
+  "id": "MUT-11",
+  "file": "corrections.py",
+  "line": 55,
+  "old": "if cid in seen:",
+  "new": "if False:",
+  "desc": "重复 correction_id 不再被拒",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 102,
+  "failed": 8,
+  "first": "D22",
+  "all_failed": [
+   "D22",
+   "D27",
+   "E01",
+   "F02",
+   "F05",
+   "F06",
+   "F07",
+   "F19"
+  ]
+ },
+ {
+  "id": "MUT-12",
+  "file": "cli.py",
+  "line": 209,
+  "old": "dups.append([key, old[\"source_file\"], old[\"source_row\"], old[\"received",
+  "new": "pass",
+  "desc": "duplicates.csv 不再记录被覆盖的落选行",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 103,
+  "failed": 7,
+  "first": "B14",
+  "all_failed": [
+   "B14",
+   "F01",
+   "F02",
+   "F07",
+   "F10",
+   "F11",
+   "F17"
+  ]
+ },
+ {
+  "id": "MUT-13",
+  "file": "reconcile.py",
+  "line": 11,
+  "old": "\"cases_closed\": sum(1 for r in master_rows if r[13] and r[15] != \"void",
+  "new": "\"cases_closed\": sum(1 for r in master_rows if r[13]),",
+  "desc": "作废件被计入已办结",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 107,
+  "failed": 3,
+  "first": "F02",
+  "all_failed": [
+   "F02",
+   "F11",
+   "F14"
+  ]
+ },
+ {
+  "id": "MUT-14",
+  "file": "cli.py",
+  "line": 257,
+  "old": "change, fields = \"updated\", \",\".join(sorted(changed))",
+  "new": "change, fields = \"updated\", \",\".join(changed)",
+  "desc": "迟到影响清单的字段列表不再按字母序",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 108,
+  "failed": 2,
+  "first": "E06",
+  "all_failed": [
+   "E06",
+   "E07"
+  ]
+ },
+ {
+  "id": "MUT-15",
+  "file": "extract.py",
+  "line": 16,
+  "old": "\"phone\": (\"phone\", \"mobile\", \"手机号\"),",
+  "new": "\"phone\": (\"phone\", \"手机号\"),",
+  "desc": "camelCase 别名 mobile 丢失，jy 来源手机号脱敏为空",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 108,
+  "failed": 2,
+  "first": "F11",
+  "all_failed": [
+   "F11",
+   "F12"
+  ]
+ },
+ {
+  "id": "MUT-16",
+  "file": "normalize.py",
+  "line": 58,
+  "old": "if normalized is None or normalized not in NORMALIZED:",
+  "new": "if normalized is None:",
+  "desc": "未知状态词直接透传而不是进 rejects",
+  "expected": "fail",
+  "verdict": "pass",
+  "passed": 92,
+  "failed": 18,
+  "first": "B09",
+  "all_failed": [
+   "B09",
+   "B15",
+   "D25",
+   "D27",
+   "D28",
+   "E01",
+   "F02",
+   "F03"
+  ]
+ },
+ {
+  "id": "EQ-01",
+  "file": "cli.py",
+  "line": 278,
+  "old": "for name in sorted(texts):",
+  "new": "for name in sorted(texts, key=lambda n: n):",
+  "desc": "等价变异：排序键等价写法，产物必须逐字节不变",
+  "expected": "pass",
+  "verdict": "pass",
+  "passed": 110,
+  "failed": 0,
+  "first": "-",
+  "all_failed": []
+ }
+]

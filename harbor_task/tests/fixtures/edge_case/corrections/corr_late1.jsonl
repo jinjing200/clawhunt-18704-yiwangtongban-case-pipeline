@@ -1,0 +1,2 @@
+{"correction_id": "EL01", "target_case_no": "ED-0007", "revision_no": 1, "arrived_at": "2026-12-28T09:00:00", "correction_type": "amend", "patch": {"finish_date": "2026-12-27", "source_status": "已办结"}}
+{"correction_id": "EL02", "target_case_no": "ED-0013", "revision_no": 1, "arrived_at": "2026-12-28T09:05:00", "correction_type": "void", "patch": {}}

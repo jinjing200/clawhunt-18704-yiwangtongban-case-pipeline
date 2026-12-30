@@ -1,0 +1,3 @@
+case_no	item_code	district_code	applicant_name	applicant_id	phone	email	accept_date	finish_date	source_status	suspend_days	received_at
+ED-0014	IT06	310101	张伟	310101198803121234	13800001234	zhang.wei@example.gov.cn	20250506	20250516	已办结	0	2025-05-16T08:00:00
+ED-0014	IT06	310101	张伟	310101198803121234	13800001234	zhang.wei@example.gov.cn	20250506	20250517	已办结	1	2025-05-18T10:00:00

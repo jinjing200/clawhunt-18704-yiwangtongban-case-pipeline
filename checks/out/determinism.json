@@ -1,0 +1,58 @@
+{
+ "datasets": {
+  "dev_case": {
+   "differing": [],
+   "files_compared": 9,
+   "ok": true,
+   "seconds_first_run": 0.09,
+   "sha256": {
+    "cases_master.csv": "ede86c42c58e65a59ed2cd2c95efcded71800d82ee007990785113e576d9cc8d",
+    "corrections_audit.csv": "0ae76e21aba9fded04d0c3179e7b20dbc21497739bd37ec637563e07abc93319",
+    "dim_districts_scd2.csv": "d02fdd7bda3a79298d2bb05f57a7725882d094bd4409781e7d60adb9c7f327cf",
+    "dim_items_scd2.csv": "3d8070f175e5a72d9fbf6c8e375420f085ca20de85a36ca6aa68f8d8ee7d96dd",
+    "duplicates.csv": "77bfa21cca7ca8b2abfc97e6b1ce73d8c64de393bb30ee17ad0ade49aa1619fc",
+    "late_impact.csv": "9739655c2779573ebd98697a1332cc12b1177afbccfdb8b26fc6913e39b5aa67",
+    "reconciliation.json": "2da48ac8f925e4ca3466129222020fd074fb54397aebc305ad3e1d950099115f",
+    "rejects.csv": "226f7de69275ac3e99909e5fe94b753de749c9bebc15918179e5a84748accabc",
+    "state.json": "56fd7852fee7b23a1440461deaba4f952dfedd002ae7b0583b129501c00b87e5"
+   }
+  },
+  "edge_case": {
+   "differing": [],
+   "files_compared": 9,
+   "ok": true,
+   "seconds_first_run": 0.03,
+   "sha256": {
+    "cases_master.csv": "2d92644377288b73514334108fe3a07216e36fc41fdaf6a9a1b770333426649c",
+    "corrections_audit.csv": "1a6f021845b55b33b73063c6e4f30cbb97fb7da93a2847d28424ef6ee7af1c85",
+    "dim_districts_scd2.csv": "d02fdd7bda3a79298d2bb05f57a7725882d094bd4409781e7d60adb9c7f327cf",
+    "dim_items_scd2.csv": "3d8070f175e5a72d9fbf6c8e375420f085ca20de85a36ca6aa68f8d8ee7d96dd",
+    "duplicates.csv": "de478c2425ae12e0bcae5b54f9ffef6211d3488f73c6a6bd98838ea0372d6e84",
+    "late_impact.csv": "9739655c2779573ebd98697a1332cc12b1177afbccfdb8b26fc6913e39b5aa67",
+    "reconciliation.json": "4e95b9547a66afd6650fced96ebc47d9361be45b22623b1a401e947b8f2dd07e",
+    "rejects.csv": "65dfdaf0e9ef034edf7d2108e05c3c346b30da23dd52e7061d39465412be78b8",
+    "state.json": "6ddc7690e89667e4528039d0ce90855af2409d7d2a546e2e36b219ee3f0da8a2"
+   }
+  },
+  "hidden_case": {
+   "differing": [],
+   "files_compared": 9,
+   "ok": true,
+   "seconds_first_run": 1.38,
+   "sha256": {
+    "cases_master.csv": "28432f3eef0b789f938e9140c8f4621ebb8939f149e87ad6ace1142772043d39",
+    "corrections_audit.csv": "2051a51f2dddc5ba5585b088a04645e5ec8e6430cb3d81582c2554def8cc7f6a",
+    "dim_districts_scd2.csv": "0b2230f04dc7dbd17e46bc915543d726944f5c16a1904bf725da5fd9b9f91875",
+    "dim_items_scd2.csv": "b51b2f00634bfdc00029eb5192d112173b3ea2609c2a0085f9457d1725204058",
+    "duplicates.csv": "60709435842c228a578ee108fadadb6d76f4bd71626951e95a74bd7713cb9375",
+    "late_impact.csv": "9739655c2779573ebd98697a1332cc12b1177afbccfdb8b26fc6913e39b5aa67",
+    "reconciliation.json": "d926852cbd7c422200eecdd5fe89b4ef7ef022d04a8e366e1c83b84b139ba07d",
+    "rejects.csv": "7ff92152777e04ba67bf443609d955c9e61106fde3b926750dcc00c89380a150",
+    "state.json": "5cfe3d32eb83a79f29789ab61a244b37eb77b8b9ef6939562918f2637a31462c"
+   }
+  }
+ },
+ "mode": "determinism",
+ "ok": true,
+ "wall_seconds": 3.0
+}

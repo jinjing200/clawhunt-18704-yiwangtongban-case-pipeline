@@ -1,0 +1,7 @@
+correction_id,target_case_no,revision_no,arrived_at,correction_type,patch
+EC07,ED-0012,2,2026-12-20T14:00:00,amend,"{""suspend_days"": ""1""}"
+EC08,ED-0004,1,2026-12-20T14:10:00,amend,"{""case_no"": ""ED-XXXX""}"
+EC01,ED-0002,9,2026-12-20T14:20:00,amend,"{""suspend_days"": ""2""}"
+EC10,NO-SUCH-CASE,1,2026-12-20T14:30:00,amend,"{""suspend_days"": ""1""}"
+EC11,ED-0003,1,2026-12-20T14:40:00,fix,{}
+EC12,ED-0003,2,2026-12-20T14:50:00,amend,"{""source_status"": ""已挂起""}"

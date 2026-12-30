@@ -1,0 +1,13 @@
+source_status,normalized_status
+已受理,accepted
+受理,accepted
+办理中,in_progress
+在办,in_progress
+待补正,awaiting_supplement
+补正材料,awaiting_supplement
+已办结,completed
+办结,completed
+不予受理,rejected
+退回,rejected
+已撤销,cancelled
+撤回,cancelled

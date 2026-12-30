@@ -1,0 +1,13 @@
+item_code,version,item_name,dept_code,committed_days,day_basis,warn_days,effective_from,effective_to,retroactive
+H01,1,企业投资项目备案,hsc,6,workday,2,2000-01-01,2022-12-31,0
+H01,2,企业投资项目备案,hsc,4,workday,1,2023-01-01,,0
+H02,1,药品经营许可,hsc,14,workday,3,2000-01-01,2024-06-30,0
+H02,2,药品经营许可,hsc,9,workday,2,2024-07-01,,1
+H03,1,不动产转移登记,hzj,10,calendar,2,2000-01-01,,0
+H04,1,医保参保登记,hyb,8,workday,2,2000-01-01,2023-12-31,0
+H04,2,医保参保登记,hyb,8,workday,2,2024-04-01,,0
+H05,1,居住证积分核定,hrs,20,workday,4,2000-01-01,,0
+H06,1,户口迁入,hga,9,workday,2,2000-01-01,2025-12-31,0
+H06,2,户口迁入,hga,6,workday,2,2026-01-01,,0
+H07,1,义务教育入学报名,hjy,25,workday,5,2000-01-01,,0
+H08,1,临时救助金核定,hyb,12,calendar,3,2000-01-01,,0

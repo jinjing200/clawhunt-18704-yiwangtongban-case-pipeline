@@ -1,0 +1,117 @@
+{
+ "blank_app": {
+  "expect": "reward 0.0",
+  "mode": "empty_blank_app",
+  "observed": {
+   "checks_failed": 95,
+   "checks_passed": 15,
+   "checks_total": 110,
+   "failed_first": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10"
+   ],
+   "groups": {
+    "contract": {
+     "failed": 14,
+     "passed": 6,
+     "total": 20
+    },
+    "core": {
+     "failed": 26,
+     "passed": 2,
+     "total": 28
+    },
+    "extract": {
+     "failed": 14,
+     "passed": 0,
+     "total": 14
+    },
+    "normalize": {
+     "failed": 15,
+     "passed": 1,
+     "total": 16
+    },
+    "reconcile": {
+     "failed": 15,
+     "passed": 5,
+     "total": 20
+    },
+    "time": {
+     "failed": 11,
+     "passed": 1,
+     "total": 12
+    }
+   },
+   "rc": 0,
+   "reward": 0.0,
+   "reward_txt": "0",
+   "seconds": 0.4
+  },
+  "ok": true
+ },
+ "expect": "reward 0.0, failed>0",
+ "mode": "empty",
+ "observed": {
+  "checks_failed": 90,
+  "checks_passed": 20,
+  "checks_total": 110,
+  "failed_first": [
+   "A02",
+   "A03",
+   "A05",
+   "A06",
+   "A07",
+   "A08",
+   "A09",
+   "A10",
+   "A11",
+   "A13"
+  ],
+  "groups": {
+   "contract": {
+    "failed": 12,
+    "passed": 8,
+    "total": 20
+   },
+   "core": {
+    "failed": 26,
+    "passed": 2,
+    "total": 28
+   },
+   "extract": {
+    "failed": 14,
+    "passed": 0,
+    "total": 14
+   },
+   "normalize": {
+    "failed": 14,
+    "passed": 2,
+    "total": 16
+   },
+   "reconcile": {
+    "failed": 15,
+    "passed": 5,
+    "total": 20
+   },
+   "time": {
+    "failed": 9,
+    "passed": 3,
+    "total": 12
+   }
+  },
+  "rc": 0,
+  "reward": 0.0,
+  "reward_txt": "0",
+  "seconds": 0.74
+ },
+ "ok": true,
+ "wall_seconds": 1.16
+}

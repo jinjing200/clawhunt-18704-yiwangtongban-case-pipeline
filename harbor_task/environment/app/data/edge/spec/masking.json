@@ -1,0 +1,25 @@
+{
+  "mask_char": "#",
+  "rules": {
+    "applicant_id": {
+      "op": "keep_edges",
+      "prefix": 2,
+      "suffix": 1
+    },
+    "applicant_name": {
+      "keep": 1,
+      "op": "keep_first",
+      "tail": 1
+    },
+    "email": {
+      "keep_local_first": 1,
+      "local_mask_len": 2,
+      "op": "email_local"
+    },
+    "phone": {
+      "op": "keep_edges",
+      "prefix": 2,
+      "suffix": 2
+    }
+  }
+}

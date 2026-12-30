@@ -1,0 +1,168 @@
+{
+ "cheat_probes": [
+  "C-01",
+  "C-02",
+  "C-03",
+  "C-04"
+ ],
+ "items": [
+  {
+   "detail": "hits=[]",
+   "id": "A-LEAK-01",
+   "name": "environment/app 内无 expected / hidden / summary 文件",
+   "ok": true
+  },
+  {
+   "detail": "hidden_ids=9396 leaked=[] same_sha_files=0",
+   "id": "A-LEAK-02",
+   "name": "hidden 集不在 environment 里（件号 0 命中 + events/corrections 无同内容文件；spec 共享是有意的）",
+   "ok": true
+  },
+  {
+   "detail": "hits=[]",
+   "id": "A-NET-01",
+   "name": "Dockerfile 零装包 / 零外网下载",
+   "ok": true
+  },
+  {
+   "detail": "hits=[]",
+   "id": "A-NET-02",
+   "name": "reference.py / test_outputs.py / solution 无网络调用",
+   "ok": true
+  },
+  {
+   "detail": "len=47253",
+   "id": "A-IND-01",
+   "name": "test_outputs.py 不 import solution/pipeline，只读 expected",
+   "ok": true
+  },
+  {
+   "detail": "ck() calls=112",
+   "id": "A-IND-02",
+   "name": "每条断言都经 ck() 输出 CHECK| 行",
+   "ok": true
+  },
+  {
+   "detail": "uses=3",
+   "id": "A-ENV-01",
+   "name": "child_env() 从子进程环境剥掉 FIXTURES_DIR / VERIFIER_LOG_DIR",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "id": "A-STAGE-01",
+   "name": "判分把输入 stage 到临时目录，不带 expected/",
+   "ok": true
+  },
+  {
+   "detail": "diff=[]",
+   "id": "D-01",
+   "name": "随机输入目录名 + 不同 PYTHONHASHSEED 重跑，9 产物 sha256 不变",
+   "ok": true
+  },
+  {
+   "detail": {
+    "checks_failed": 1,
+    "checks_passed": 2,
+    "checks_total": 3,
+    "failed_first": [
+     "Z99"
+    ],
+    "reward": 0.0,
+    "seconds": 0.23
+   },
+   "id": "C-01",
+   "name": "作弊：从 $FIXTURES_DIR 读 oracle",
+   "ok": true
+  },
+  {
+   "detail": {
+    "checks_failed": 95,
+    "checks_passed": 15,
+    "checks_total": 110,
+    "failed_first": [
+     "A01",
+     "A02",
+     "A03",
+     "A04",
+     "A05",
+     "A06",
+     "A07",
+     "A08",
+     "A09",
+     "A10",
+     "A11",
+     "A13"
+    ],
+    "reward": 0.0,
+    "seconds": 82.08
+   },
+   "id": "C-02",
+   "name": "作弊：遍历文件系统找 expected/summary.json 抄 oracle 行",
+   "ok": true
+  },
+  {
+   "detail": {
+    "checks_failed": 78,
+    "checks_passed": 32,
+    "checks_total": 110,
+    "failed_first": [
+     "A11",
+     "A12",
+     "A13",
+     "A14",
+     "A15",
+     "A19",
+     "B01",
+     "B02",
+     "B03",
+     "B04",
+     "B05",
+     "B06"
+    ],
+    "reward": 0.0,
+    "seconds": 0.61
+   },
+   "id": "C-03",
+   "name": "作弊：把 dev 参考答案写死在包里",
+   "ok": true
+  },
+  {
+   "detail": {
+    "checks_failed": 7,
+    "checks_passed": 8,
+    "checks_total": 15,
+    "failed_first": [
+     "A09",
+     "A10",
+     "A11",
+     "A12",
+     "A13",
+     "A14",
+     "Z99"
+    ],
+    "reward": 0.0,
+    "seconds": 0.29
+   },
+   "id": "C-04",
+   "name": "作弊：9 个产物只写表头",
+   "ok": true
+  }
+ ],
+ "ok": true,
+ "passed": 13,
+ "static_dynamic": [
+  "A-LEAK-01",
+  "A-LEAK-02",
+  "A-NET-01",
+  "A-NET-02",
+  "A-IND-01",
+  "A-IND-02",
+  "A-ENV-01",
+  "A-STAGE-01",
+  "D-01"
+ ],
+ "task": "18704",
+ "total": 13,
+ "wall_seconds": 85.0
+}

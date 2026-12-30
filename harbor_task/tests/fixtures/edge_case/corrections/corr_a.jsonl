@@ -1,0 +1,6 @@
+{"correction_id": "EC01", "target_case_no": "ED-0001", "revision_no": 1, "arrived_at": "2026-12-20T10:00:00", "correction_type": "amend", "patch": {"finish_date": "2023-06-13", "source_status": "已办结"}}
+{"correction_id": "EC02", "target_case_no": "ED-0002", "revision_no": 1, "arrived_at": "2026-12-20T10:05:00", "correction_type": "amend", "patch": {"phone": "13000009999"}}
+{"correction_id": "EC03", "target_case_no": "ED-0001", "revision_no": 2, "arrived_at": "2026-12-20T11:00:00", "correction_type": "amend", "patch": {"suspend_days": "1"}}
+{"correction_id": "EC04", "target_case_no": "ED-0001", "revision_no": 3, "arrived_at": "2026-12-20T12:00:00", "correction_type": "reverse", "patch": {}}
+{"correction_id": "EC05", "target_case_no": "ED-0003", "revision_no": 1, "arrived_at": "2026-12-20T12:30:00", "correction_type": "reverse", "patch": {}}
+{"correction_id": "EC06", "target_case_no": "ED-0012", "revision_no": 1, "arrived_at": "2026-12-20T13:00:00", "correction_type": "void", "patch": {}}

@@ -1,0 +1,51 @@
+{
+  "as_of": "2027-02-28",
+  "by_sla": {
+    "closed_on_time": 3816,
+    "closed_overdue": 9122,
+    "normal": 450,
+    "overdue": 3754,
+    "void": 1985,
+    "warning": 134
+  },
+  "by_status": {
+    "accepted": 1378,
+    "awaiting_supplement": 1460,
+    "cancelled": 4194,
+    "completed": 4169,
+    "in_progress": 1821,
+    "rejected": 4254,
+    "void": 1985
+  },
+  "counts": {
+    "cases_closed": 12938,
+    "cases_master": 19261,
+    "cases_open": 4338,
+    "cases_voided": 1985,
+    "cases_with_corrections": 11903,
+    "corrections_invalid": 906,
+    "corrections_rejected": 11090,
+    "corrections_total": 30000,
+    "corrections_valid": 18004,
+    "records_after_as_of": 98,
+    "records_deduped": 0,
+    "records_rejected": 643,
+    "records_total": 20002
+  },
+  "files": 20,
+  "late_rounds": [],
+  "preset": "hidden",
+  "reason_counts": {
+    "bad_correction_row": 1555,
+    "bad_row": 2,
+    "case_voided": 1351,
+    "correction_target_not_found": 2280,
+    "finish_before_accept": 1651,
+    "no_applicable_item_version": 103,
+    "patch_forbidden_field": 1642,
+    "reverse_without_target": 1956,
+    "unknown_district": 143,
+    "unknown_item_code": 159,
+    "unknown_status_word": 891
+  }
+}

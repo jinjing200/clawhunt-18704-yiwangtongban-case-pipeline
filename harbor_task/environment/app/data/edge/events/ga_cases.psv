@@ -1,0 +1,3 @@
+case_no|item_code|district_code|applicant_name|applicant_id|phone|email|accept_date|finish_date|source_status|suspend_days|received_at|note
+ED-0014|IT06|310101|张伟|310101198803121234|13800001234|zhang.wei@example.gov.cn|2025-05-06|2025-05-16|已办结|0|2025-05-06T09:30:00|extra note, ignored
+ED-0018|IT06|310101|张伟|310101198803121234|13800001234|zhang.wei@example.gov.cn|2026-02-02|2026-02-12|已办结|0|2026-02-02T09:30:00|extra note, ignored

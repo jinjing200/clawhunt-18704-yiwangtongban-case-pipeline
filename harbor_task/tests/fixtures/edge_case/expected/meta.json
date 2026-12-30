@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-12-31",
+  "by_sla": {
+    "closed_on_time": 10,
+    "closed_overdue": 3,
+    "normal": 1,
+    "overdue": 4,
+    "void": 2,
+    "warning": 2
+  },
+  "by_status": {
+    "accepted": 4,
+    "completed": 13,
+    "in_progress": 3,
+    "void": 2
+  },
+  "counts": {
+    "cases_closed": 13,
+    "cases_master": 22,
+    "cases_open": 7,
+    "cases_voided": 2,
+    "cases_with_corrections": 9,
+    "corrections_invalid": 2,
+    "corrections_rejected": 8,
+    "corrections_total": 20,
+    "corrections_valid": 10,
+    "records_after_as_of": 1,
+    "records_deduped": 4,
+    "records_rejected": 13,
+    "records_total": 40
+  },
+  "files": 23,
+  "late_rounds": [
+    [
+      "corrections/corr_late1.jsonl"
+    ],
+    [
+      "events/mz_late.jsonl"
+    ]
+  ],
+  "preset": "edge",
+  "reason_counts": {
+    "bad_correction_row": 1,
+    "bad_row": 1,
+    "case_voided": 1,
+    "correction_target_not_found": 1,
+    "district_merge_unresolved": 1,
+    "duplicate_correction": 1,
+    "finish_before_accept": 1,
+    "invalid_date": 1,
+    "invalid_suspend_days": 1,
+    "invalid_timestamp": 1,
+    "missing_required_field": 1,
+    "no_applicable_item_version": 2,
+    "patch_forbidden_field": 1,
+    "reverse_without_target": 1,
+    "unknown_dept": 2,
+    "unknown_district": 1,
+    "unknown_item_code": 1,
+    "unknown_status_word": 2
+  }
+}

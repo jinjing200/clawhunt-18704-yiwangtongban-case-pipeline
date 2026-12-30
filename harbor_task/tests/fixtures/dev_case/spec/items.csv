@@ -1,0 +1,14 @@
+item_code,version,item_name,dept_code,committed_days,day_basis,warn_days,effective_from,effective_to,retroactive
+IT01,1,企业开办一件事,mz,7,workday,2,2020-01-01,2023-12-31,0
+IT01,2,企业开办一件事,mz,5,workday,2,2024-01-01,,0
+IT02,1,食品经营许可,sc,12,workday,3,2000-01-01,2025-06-30,0
+IT02,2,食品经营许可,sc,8,workday,2,2025-07-01,,1
+IT03,1,不动产登记,zj,15,calendar,3,2000-01-01,,0
+IT04,1,社会保障卡申领,rs,10,workday,2,2000-01-01,2024-12-31,0
+IT04,2,社会保障卡申领,rs,10,workday,2,2025-03-01,,0
+IT05,1,住房公积金提取,zj,7,calendar,2,2000-01-01,,0
+IT06,1,户口迁移,ga,8,workday,2,2000-01-01,2025-12-31,0
+IT06,2,户口迁移,ga,6,workday,2,2026-01-01,,0
+IT07,1,学位申请,jy,20,workday,5,2000-01-01,,0
+IT08,1,医疗救助,yb,10,calendar,3,2000-01-01,,0
+IT09,1,退役安置,rs,12,workday,3,2000-01-01,,0
